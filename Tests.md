@@ -1,5 +1,7 @@
 # Tests
 
+>Section pending approval
+
 This section provides guidance on how to run tests for the application.
 
 >May need to be double checked for accuracy
